@@ -1,0 +1,85 @@
+/* Container styling */
+.dp-product-data-fields {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.dp-product-data-fields h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.dp-product-data-variation-fields {
+    margin-top: 15px;
+    padding: 10px;
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.dp-product-data-variation-fields h4 {
+    margin-top: 0;
+    color: #555;
+}
+
+.dp-field {
+    margin-bottom: 15px;
+}
+
+.dp-field.conditional-hidden {
+    display: none;
+}
+
+.checkbox-label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+.dp-field select[multiple] {
+    min-height: 100px;
+}
+
+/* Minimal layout refinements for inputs and suggestion chips */
+.dp-product-data-fields .description { display: inline-flex; padding-left: 10px; }
+
+/* Place Clear button on the same row, aligned to the right of the input/select */
+.dp-product-data-fields .form-field .dp-clear-inside,
+.dp-product-data-variation-fields .form-field .dp-clear-inside {
+    float: right;
+    margin-left: 8px;
+}
+
+#variable_product_options .form-row select {
+    max-width: calc(100% - 60px);
+}
+
+/* Suggestion chips row */
+.dp-suggestions-inside {
+    margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.dp-suggestions-inside .button {
+    margin-right: 0;
+}
+
+/* Ensure description appears under the control */
+.dp-product-data-fields .form-field > .description {
+    display: block;
+    margin-top: 6px;
+    padding-left: 0;
+    clear: both;
+}
+
+.dp-field .description {
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+    display: block;
+}

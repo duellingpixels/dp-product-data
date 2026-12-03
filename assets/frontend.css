@@ -1,0 +1,139 @@
+/**
+ * DP Product Data Frontend Styles
+ *
+ * Styling for frontend display
+ *
+ * @package DP_Product_Data
+ */
+
+/* Product data tab */
+.woocommerce-product-attributes-item--_dp_age_group,
+.woocommerce-product-attributes-item--_dp_sex,
+.woocommerce-product-attributes-item--_dp_neckline,
+.woocommerce-product-attributes-item--_dp_sleeve_style,
+.woocommerce-product-attributes-item--_dp_material,
+.woocommerce-product-attributes-item--_dp_features,
+.woocommerce-product-attributes-item--_dp_color {
+    background-color: #f8f9fa;
+}
+
+.woocommerce-product-attributes-item--_dp_shoe_size_uk,
+.woocommerce-product-attributes-item--_dp_shoe_size_us_men,
+.woocommerce-product-attributes-item--_dp_shoe_size_us_women,
+.woocommerce-product-attributes-item--_dp_shoe_size_eur {
+    background-color: #e3f2fd;
+}
+
+/* Shoe size system fields */
+.woocommerce-product-attributes-item--_dp_shoe_size_systems {
+    background-color: #fff3e0;
+    font-weight: 600;
+}
+
+/* Field labels */
+.woocommerce-product-attributes-item--_dp_age_group .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_sex .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_neckline .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_sleeve_style .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_material .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_features .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_color .woocommerce-product-attributes-item__label {
+    color: #f0a500;
+    font-weight: 600;
+}
+
+.woocommerce-product-attributes-item--_dp_shoe_size_uk .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_shoe_size_us_men .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_shoe_size_us_women .woocommerce-product-attributes-item__label,
+.woocommerce-product-attributes-item--_dp_shoe_size_eur .woocommerce-product-attributes-item__label {
+    color: #0073aa;
+    font-weight: 600;
+}
+
+/* Field values */
+.woocommerce-product-attributes-item--_dp_features .woocommerce-product-attributes-item__value {
+    font-style: italic;
+}
+
+.woocommerce-product-attributes-item--_dp_shoe_size_systems .woocommerce-product-attributes-item__value {
+    font-weight: 600;
+}
+
+/* Cart item data */
+.cart .dp-cart-item-data {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+.cart .dp-cart-item-data h4 {
+    margin: 0 0 5px 0;
+}
+
+.cart .dp-cart-item-data p {
+    margin: 2px 0;
+}
+
+/* Order item meta */
+.order_item .dp-order-item-meta {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+.order_item .dp-order-item-meta h4 {
+    margin: 0 0 5px 0;
+}
+
+.order_item .dp-order-item-meta p {
+    margin: 2px 0;
+    font-size: 13px;
+    color: #666;
+}
+
+/* Variation data display */
+.variation .dp-variation-data {
+    margin-top: 10px;
+    padding: 8px;
+    background: #f0f8ff;
+    border-left: 3px solid #0073aa;
+    border-radius: 0 3px 3px 0;
+}
+
+.variation .dp-variation-data p {
+    margin: 2px 0;
+    font-size: 13px;
+    color: #0073aa;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .woocommerce-product-attributes-item--_dp_features .woocommerce-product-attributes-item__value {
+        font-size: 14px;
+    }
+    
+    .cart .dp-cart-item-data,
+    .order_item .dp-order-item-meta {
+        padding: 8px;
+    }
+}
+
+/* Print styles */
+@media print {
+    .woocommerce-product-attributes-item--_dp_age_group,
+    .woocommerce-product-attributes-item--_dp_sex,
+    .woocommerce-product-attributes-item--_dp_neckline,
+    .woocommerce-product-attributes-item--_dp_sleeve_style,
+    .woocommerce-product-attributes-item--_dp_material,
+    .woocommerce-product-attributes-item--_dp_features,
+    .woocommerce-product-attributes-item--_dp_color,
+    .woocommerce-product-attributes-item--_dp_shoe_size_uk,
+    .woocommerce-product-attributes-item--_dp_shoe_size_us_men,
+    .woocommerce-product-attributes-item--_dp_shoe_size_us_women,
+    .woocommerce-product-attributes-item--_dp_shoe_size_eur {
+        background-color: transparent !important;
+        border: 1px solid #ddd;
+    }
+}
