@@ -304,6 +304,15 @@ class DP_Product_Data {
     }
 
     /**
+     * WooCommerce missing notice
+     */
+    public function woocommerce_missing_notice() {
+        echo '<div class="notice notice-error"><p>';
+        echo esc_html__('DP Product Data requires WooCommerce. Please install and activate WooCommerce.', 'dp-product-data');
+        echo '</p></div>';
+    }
+
+    /**
      * WooCommerce functions missing notice
      */
     public function woocommerce_functions_missing_notice() {
