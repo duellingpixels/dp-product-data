@@ -38,7 +38,7 @@ DP Product Data is a comprehensive WordPress plugin that extends WooCommerce wit
 * Color (Free text input)
 
 **Shoe Fields:**
-* Shoe Size Systems (UK, US, EUR - multiple selection)
+* Shoe sizes (UK, US Men, US Women, EUR), set on each variation
 * UK Shoe Sizes (2, 2.5, 3, 3.5, ... 15)
 * US Men Shoe Sizes (3, 3.5, 4, 4.5, ... 17)
 * US Women Shoe Sizes (4, 4.5, 5, 5.5, ... 17)
@@ -86,7 +86,7 @@ All fields are mapped according to Google Merchant Center requirements:
 2. Activate the plugin through the 'Plugins' screen in WordPress
 3. Ensure WooCommerce is installed and activated
 4. Go to WooCommerce > Products and edit any product to see the new fields
-5. Manage feeds in Products > Feeds. Copy feed URLs from the table
+5. Manage feeds in Products > Data Feeds. Copy feed URLs from the table
 
 == Usage ==
 
@@ -94,7 +94,7 @@ All fields are mapped according to Google Merchant Center requirements:
 
 1. **Install and Activate**: Upload and activate the plugin through WordPress admin
 2. **Configure Fields**: Go to WooCommerce > Products and edit any product to see the new fields
-3. **Create Feeds**: Navigate to Products > Feeds to create your first product feed
+3. **Create Feeds**: Navigate to Products > Data Feeds to create your first product feed
 4. **Test Feeds**: Use the Preview + Debug feature to verify your feed output
 
 ### Detailed Usage
@@ -108,7 +108,7 @@ All fields are mapped according to Google Merchant Center requirements:
 - Fields appear in the "Additional Information" tab on the frontend
 
 **Variable Products:**
-- **Parent Product**: Set default values in the "Product Data Feed" tab
+- **Parent Product**: Set default values in the "Product Data" tab
 - **Variations**: Each variation can override parent defaults
 - **Shoe Sizes**: Only available on variations (not parent products)
 - **Frontend Display**: Shows variation-specific values, falls back to parent defaults
@@ -129,12 +129,12 @@ All fields are mapped according to Google Merchant Center requirements:
 #### 3) Multi-Feed Management
 
 **Creating Feeds:**
-1. Go to Products > Feeds in WordPress admin
+1. Go to Products > Data Feeds in WordPress admin
 2. Click "Add New Feed"
 3. Configure:
    - **Name**: Descriptive name for your feed
    - **Format**: Choose XML, CSV, or TSV
-   - **Filters**: Select categories, tags, and stock status
+   - **Filters**: Select categories and tags, and choose whether to include in-stock products only
    - **Fields**: Choose which fields to include
 
 **Feed Actions:**
@@ -154,12 +154,12 @@ All fields are mapped according to Google Merchant Center requirements:
 
 **Caching System:**
 - Feeds are cached for 1 hour by default
-- Hourly cron job automatically refreshes caches
+- Cached Google and Bing feeds expire after one hour
 - Manual cache regeneration available per feed or globally
 
 **Logging & Diagnostics:**
 - Comprehensive logging system for troubleshooting
-- View logs in Products > Feeds > Diagnostics & Logs
+- View logs in Products > Data Feeds > Diagnostics & Logs
 - Download log files for external analysis
 - Configurable log levels (Debug, Info, Warning, Error)
 
@@ -248,7 +248,7 @@ The plugin provides hooks and filters for developers to extend functionality. Fi
 
 = How do I troubleshoot feed issues? =
 
-1. **Check Logs**: Go to Products > Feeds > Diagnostics & Logs to view recent log entries
+1. **Check Logs**: Go to Products > Data Feeds > Diagnostics & Logs to view recent log entries
 2. **Use Debug Mode**: Add `&debug=1` to your feed URL to see validation warnings
 3. **Validate Feed**: Use the Validate button in the feed management interface
 4. **Check Permissions**: Ensure the log directory is writable
@@ -260,7 +260,7 @@ Shoe sizes are only available on product variations, not parent products. Make s
 
 = How do I add custom attributes to structured titles? =
 
-Use the Structured Title Settings in Products > Feeds to whitelist product attributes that should be automatically included in structured titles.
+Use the Structured Title Settings in Products > Data Feeds to whitelist product attributes that should be automatically included in structured titles.
 
 = Can I use this with other feed plugins? =
 

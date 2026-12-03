@@ -1,16 +1,17 @@
 # DP Product Data
 
-A WooCommerce plugin that adds the product fields Google Merchant Center asks for, then builds product feeds from them for Google, Bing and spreadsheets.
+A WooCommerce plugin that adds product fields for clothing and shoes, such as age group, gender, colour and size, then builds product feeds for Google, Bing and spreadsheets.
 
 Made by [Duelling Pixels](https://duellingpixels.com/). Free to use under the GPL, version 2 or later.
 
 ## What it does
 
-- **Extra product fields.** Age group, gender, colour, material, neckline, sleeve style and features for clothing. Size systems and sizes in UK, US and EUR for shoes.
-- **Works with variations.** Set defaults on the parent product and override them on each variation. Shoe sizes are set on variations.
+- **Extra product fields.** Age group, gender, colour, material, neckline, sleeve style and features for clothing. Shoe sizes in UK, US men's, US women's and EUR.
+- **Works with variations.** Set defaults on the parent product and override them on each variation. Shoe sizes are set on each variation only.
 - **Product feeds in four formats.** Google XML, Bing XML, CSV and TSV.
-- **More than one feed.** Each feed has its own name, format, filters by category, tag and stock status, and its own choice of fields.
-- **Preview and debug.** Add `preview=1` to a feed address to skip the cache, or `debug=1` to see validation notes.
+- **More than one feed.** Each feed has its own name and format, and can be limited by category, by tag and to in-stock products only. For the Google and Bing XML feeds you also choose which fields to include. CSV and TSV feeds always have the same columns.
+- **What the feeds carry.** Colour, material, gender, age group, size and size system from this plugin, plus brand, GTIN, MPN, Google product category and extra images where the store already holds them. Neckline, sleeve style and features are saved, exported and shown on the product page, but are not written to a feed.
+- **Preview and debug.** On a Google or Bing XML feed, add `preview=1` to the address to skip the cache, or `debug=1` to see validation notes.
 - **Import and export** of the field values.
 - **Shows on the product page.** The values appear in the Additional Information tab.
 
@@ -26,7 +27,7 @@ Made by [Duelling Pixels](https://duellingpixels.com/). Free to use under the GP
 2. In the WordPress admin, go to Plugins > Add New > Upload Plugin and choose the zip.
 3. Activate it. WooCommerce must be active.
 4. Edit a product to fill in the new fields.
-5. Go to Products > Feeds to create a feed, then copy its address into Google Merchant Center or Bing.
+5. Go to Products > Data Feeds to create a feed, then copy its address into Google Merchant Center or Bing.
 
 ## Feed addresses
 
@@ -37,11 +38,15 @@ Made by [Duelling Pixels](https://duellingpixels.com/). Free to use under the GP
 /wp-json/dp-product-data/v1/feed/tsv?feed_id=YOUR_FEED_ID
 ```
 
-The full guide, with every field and setting, is in [readme.txt](readme.txt).
+Feed addresses need no login, so anyone who has an address can read that feed. A feed lists published products only.
+
+More detail on each field and setting is in [readme.txt](readme.txt).
+
+Tested up to WordPress 6.4 and WooCommerce 8.0.
 
 ## Privacy
 
-The plugin does not collect or send any personal data. All product data stays in your WordPress site.
+The plugin does not collect personal data and makes no requests to outside servers. Product data leaves your site only through the feeds you create.
 
 ## Licence
 
